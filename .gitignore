@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Local config / secrets — never commit a real one
+.env
+
+# Bench output (runtime artifacts, not inputs)
+results.json
+*.results.json
+
+# Editor / OS cruft
+.DS_Store
+.idea/
+.vscode/
+*.swp
